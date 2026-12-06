@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events | CHEC</title>
+  <link rel="icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-nav"></div>
+
+  <header class="hero page-hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">Events</span>
+        <h1>What's <span>coming up</span></h1>
+        <p>Trips, workshops and events. Sign up using the links below.</p>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Upcoming</span>
+        <h2>Upcoming events</h2>
+      </div>
+
+      <!--
+        TO ADD AN EVENT: copy everything from <div class="card event"> to its closing </div>,
+        paste it below, and change the month, day, title, details and sign-up link.
+      -->
+
+      <div class="card event">
+        <div class="date-box"><div class="month">JAN</div><div class="day">15</div></div>
+        <div>
+          <span class="tag">Field trip</span>
+          <h3 style="margin-top:8px;">Google field trip</h3>
+          <div class="event-meta">
+            <span>📅 Friday, January 15, 10:00 AM to 1:00 PM</span>
+            <span>📍 Google</span>
+          </div>
+          <p>See what working in tech looks like at one of the biggest companies in the world. Coordinated by Alix Holder of STEAM Ahead. The schedule isn't final yet, but here's the plan so far:</p>
+          <ul class="check-list" style="margin-top:12px;">
+            <li><strong>10:00 to 10:10 AM</strong> · Arrival and check in</li>
+            <li><strong>10:10 to 11:00 AM</strong> · Office tour</li>
+            <li><strong>11:00 to 11:30 AM</strong> · Career panel</li>
+            <li><strong>11:30 AM to 12:15 PM</strong> · Student presentations</li>
+            <li><strong>12:15 to 1:00 PM</strong> · Lunch</li>
+          </ul>
+          <div class="btn-row" style="margin-top:16px;">
+            <!-- When sign-ups open: change href="join.html" to the sign-up link and the text to "Sign up" -->
+            <a class="btn btn-yellow" href="join.html">Get updates</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card event">
+        <div class="date-box"><div class="month">FEB</div><div class="day">11</div></div>
+        <div>
+          <span class="tag">Field trip</span>
+          <h3 style="margin-top:8px;">Museum of Science</h3>
+          <div class="event-meta">
+            <span>📅 February 11</span>
+            <span>📍 Museum of Science, Boston</span>
+          </div>
+          <p>Details and sign-up will be posted here and in Google Classroom.</p>
+          <div class="btn-row" style="margin-top:16px;">
+            <a class="btn btn-yellow" href="join.html">Get updates</a>
+            <a class="btn btn-outline" href="https://www.mos.org" target="_blank" rel="noopener">Museum website</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card event">
+        <div class="date-box"><div class="month">MAR</div><div class="day" style="font-size:1.3rem;padding:6px 0;">Early</div></div>
+        <div>
+          <span class="tag">Field trip</span>
+          <h3 style="margin-top:8px;">BPS STEM Fair</h3>
+          <div class="event-meta">
+            <span>📅 Early March, exact date TBA</span>
+          </div>
+          <p>Details and sign-up will be posted here and in Google Classroom.</p>
+          <div class="btn-row" style="margin-top:16px;">
+            <a class="btn btn-yellow" href="join.html">Get updates</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAST EVENTS: once an event is done, add a section here with a short recap and a link to gallery.html -->
+
+  <div id="site-footer"></div>
+  <script src="script.js"></script>
+</body>
+</html>

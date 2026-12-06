@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team & Partners | CHEC</title>
+  <link rel="icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-nav"></div>
+
+  <header class="hero page-hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">Team & Partners</span>
+        <h1>The people behind <span>CHEC</span></h1>
+        <p>Our student leaders, facilitators, advisor and the organizations we work with.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- LEADERSHIP -->
+  <section>
+    <div class="container">
+      <div class="section-header center">
+        <span class="eyebrow">Leadership</span>
+        <h2>Student leaders</h2>
+      </div>
+      <!--
+        TO ADD A PHOTO: put it in the photos folder and replace the <div class="avatar">..</div>
+        with <img class="avatar" src="photos/name.jpg" alt="Name">
+      -->
+      <div class="grid grid-3">
+        <div class="card person"><div class="avatar">JB</div><h3>Jacob Binkowski</h3><div class="role">President</div><p><a href="mailto:jbinkowski@bostonk12.org">jbinkowski@bostonk12.org</a></p></div>
+        <div class="card person"><div class="avatar">FW</div><h3>Frankie Williams</h3><div class="role">Vice President</div><p><a href="mailto:fwilliams11@bostonk12.org">fwilliams11@bostonk12.org</a></p></div>
+        <!-- Update the role once it's decided -->
+        <div class="card person"><div class="avatar">LR</div><h3>Lewandis Rivera</h3><div class="role">Leadership Team</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACILITATORS + ADVISOR -->
+  <section class="section-alt">
+    <div class="container">
+      <div class="section-header center">
+        <span class="eyebrow">Facilitators &amp; Advisor</span>
+        <h2>Helping run CHEC</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card person"><div class="avatar">NT</div><h3>Nikolas Taylor</h3><div class="role">Facilitator</div></div>
+        <!-- Add Sebastion's last name here -->
+        <div class="card person"><div class="avatar">S</div><h3>Sebastion</h3><div class="role">Facilitator</div></div>
+        <div class="card person"><div class="avatar">C</div><h3>Ms. Chowdhury</h3><div class="role">Faculty Advisor</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section id="partners">
+    <div class="container">
+      <div class="section-header center">
+        <span class="eyebrow">Partners</span>
+        <h2>Organizations we work with</h2>
+      </div>
+      <!-- TO ADD A PARTNER: copy the whole card below and change the name, text and link -->
+      <div class="grid grid-3" style="justify-content:center;grid-template-columns:minmax(0,420px);">
+        <div class="card partner">
+          <!-- Replace the text with <img src="photos/steam-ahead-logo.png" alt="STEAM Ahead"> once you have the logo -->
+          <div class="partner-logo">STEAM Ahead</div>
+          <p>Partner organization supporting CHEC.</p>
+          <!-- Replace # with their website -->
+          <p style="margin-top:8px;"><a href="#">Visit website</a></p>
+        </div>
+      </div>
+
+      <div class="callout" style="margin-top:50px;">
+        <div>
+          <h2>Partner with us</h2>
+          <p>Schools, companies and programs: we're always looking for people to learn from, visit and build with.</p>
+        </div>
+        <a class="btn" href="mailto:latinacademychec@gmail.com?subject=Partnering%20with%20CHEC">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="script.js"></script>
+</body>
+</html>

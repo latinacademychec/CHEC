@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | CHEC</title>
+  <link rel="icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-nav"></div>
+
+  <header class="hero page-hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">Gallery</span>
+        <h1>CHEC in <span>action</span></h1>
+        <p>Builds, workshops, trips and everything in between. Click a photo to see it bigger.</p>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <!--
+        TO ADD A PHOTO:
+        1. Put the photo in the "photos" folder (example: photos/pc-build-1.jpg)
+        2. Copy this line and change the file name and description:
+           <figure><img src="photos/pc-build-1.jpg" alt="Members building a PC"><figcaption>Members building a PC</figcaption></figure>
+        3. Delete the placeholder boxes once you have real photos.
+      -->
+      <div class="gallery">
+        <figure class="placeholder-photo">Photo coming soon</figure>
+        <figure class="placeholder-photo">Photo coming soon</figure>
+        <figure class="placeholder-photo">Photo coming soon</figure>
+        <figure class="placeholder-photo">Photo coming soon</figure>
+        <figure class="placeholder-photo">Photo coming soon</figure>
+        <figure class="placeholder-photo">Photo coming soon</figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox">
+    <button aria-label="Close">×</button>
+    <img src="" alt="">
+    <p></p>
+  </div>
+
+  <div id="site-footer"></div>
+  <script src="script.js"></script>
+</body>
+</html>
