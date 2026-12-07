@@ -63,12 +63,10 @@ function setupLightbox() {
   const box = document.getElementById("lightbox");
   if (!box) return;
   const img = box.querySelector("img");
-  const cap = box.querySelector("p");
   document.querySelectorAll(".gallery figure img").forEach(el => {
     el.parentElement.addEventListener("click", () => {
       img.src = el.src;
       img.alt = el.alt;
-      cap.textContent = el.alt;
       box.classList.add("open");
     });
   });
