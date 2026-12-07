@@ -211,3 +211,11 @@ footer a:hover { color: var(--yellow); }
 footer ul { list-style: none; }
 footer li { margin: 6px 0; }
 .footer-bottom { border-top: 1px solid #23262b; margin-top: 34px; padding-top: 20px; text-align: center; }
+
+/* Videos */
+.video-card { padding: 14px; }
+.video-card video { width: 100%; aspect-ratio: 9 / 16; max-height: 520px; object-fit: cover; border-radius: 10px; background: #000; display: block; }
+.video-card p { margin-top: 10px; font-size: 0.95rem; }
+.feature-video { display: grid; grid-template-columns: 1fr 1.1fr; gap: 50px; align-items: center; }
+.feature-video video { width: 100%; max-width: 360px; aspect-ratio: 9 / 16; border-radius: 16px; background: #000; margin: 0 auto; display: block; box-shadow: 0 20px 50px rgba(0,0,0,0.35); }
+@media (max-width: 820px) { .feature-video { grid-template-columns: 1fr; } }
